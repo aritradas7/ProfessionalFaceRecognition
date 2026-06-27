@@ -1,0 +1,6 @@
+deepface
+insightface
+onnxruntime
+opencv-python
+faiss-cpu
+numpy
